@@ -1,6 +1,18 @@
+<img src=".github/readme-banner.svg" width="100%" alt="Python Notebook Lab · Python, Jupyter, Dictionaries">
+
 # Python exercises and notebooks
 
 My Python coursework combines short scripts with Jupyter notebooks for experimenting with data structures.
+
+## First run
+
+Running [Tut1.py](Python/Tut1.py) prints the following line.
+
+```text
+Hello, Alice! Welcome to Python programming.
+```
+
+Change the example name in your local copy and run it again to see how the function argument affects the output.
 
 ## Start with a script
 
